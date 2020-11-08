@@ -10,3 +10,9 @@
 ![alt text](images/ClassDiagram.png)
 ## CRC
 ![alt text](images/CRC.png)
+## TOR
+![alt text](images/TOR.png)
+## State Diagram
+![alt text](images/StateDiagram.jpg)
+## Use Case Scenarios
+![alt text](images/UseCaseScenarios.png)
