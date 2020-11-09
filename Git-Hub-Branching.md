@@ -16,8 +16,9 @@ Great Short Video On Branching
 
 **Branch Commands**
 
-1. Git branch <branch name>
-2. Git checkout <branch name>
-3. Merge new branch in main, git merge <branch name>
-4. To delete a branch, git branch -d <branch name>
-5. Delete remote branch from local, git push origin --delete <branch name> --delete
+1. Git branch "branch name"
+2. Git checkout "branch name"
+3. Merge new branch in main, git merge "branch name"
+4. To delete a local branch, git branch -d "branch name"
+5. Delete remote branch (on GitHub) from local, git push origin --delete "branch name" --delete
+6. Git branch(to see what branch you're working on)
