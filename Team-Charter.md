@@ -1,4 +1,3 @@
-## Sequence Diagram
 ![Team Charter Table](images/CharterTable.png)
 
 
