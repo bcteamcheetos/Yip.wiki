@@ -14,7 +14,7 @@ GitHub Repo/Wiki:
 ## Staffing ##
 ![Team Staffing Roles](tableImages/StaffingRoles.png)
 
-** Task List-Work Breakdown Structure (WBS)**
+ **Task List-Work Breakdown Structure (WBS)**
 
  ## 1. Tasks Remaining to do-Major Checkpoints
 
