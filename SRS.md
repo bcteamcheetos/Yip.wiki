@@ -1,6 +1,6 @@
-# **Sprint 2**
 
-## App Title
+
+## App Title-Yip
 
 ## Author: Team Cheeots, ISIT 320 Bellevue College, Fall 2020
 
