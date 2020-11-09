@@ -1,7 +1,7 @@
 Project Deliverables
  * [SRS](https://github.com/bcteamcheetos/Yip/wiki/SRS)
  * [Team Charter](https://github.com/bcteamcheetos/Yip/wiki/Team-Charter)
- * [Team Charter](https://github.com/bcteamcheetos/Yip/wiki/Weekly-Team-Status-Report)
+ * [Weekly Team Status Report](https://github.com/bcteamcheetos/Yip/wiki/Weekly-Team-Status-Report)
 
 
 GitHub Docs
