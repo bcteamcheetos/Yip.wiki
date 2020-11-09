@@ -1,4 +1,5 @@
-
+## Sequence Diagram
+![Team Charter Table](images/CharterTable.png)
 
 
 ## 1.  Team purpose: 
@@ -22,7 +23,7 @@ Our team “Cheetos” has come together in order to build a unique app with the
 
  
 
-  a)     Task Assignments: 
+  a)   Task Assignments: 
 
    Project Lead Alejandra is responsible for doling out responsibilities based upon team roles and the task list itself. A task list will be publicly available on the group Teams page in a .docx file. 
 
