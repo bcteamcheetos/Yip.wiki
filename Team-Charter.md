@@ -1,3 +1,4 @@
+
 ![Team Charter Table](images/CharterTable.png)
 
 
