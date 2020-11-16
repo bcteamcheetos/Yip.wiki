@@ -7,17 +7,17 @@ __To post a new review__, a client will enter their review data on the new revie
 __To view the list of reviews__, the MVC View for the list-page will use a controller method that runs a SELECT * GET through the MongoDB API that will populate a specific div on the list of reviews view that contains specific information for each review, including a hotlink to that specific review’s view-page that populates with that specific JSON object ID.  
 
 __Code will be updated, replacing cars with reviews__
+
   ![Team Staffing Roles](images/GetAPI.png)
 
 __To edit a review__, a temporary internal JSON object will be created as a copy and populate an edit-review view.  Once that is submitted, it will replace the changed columns in the JSON object’s MongoDB ID row (using the original ID).
 
-![Team Staffing Roles](images/EditAPI.png)
+ ![Team Staffing Roles](images/EditAPI.png)
 
 __To delete a review__, the entire row will be removed. 
+
   ![Team Staffing Roles](images/DeleteAPI.png)
 
-
- 
 
 ## __Independent API Implementation__ 
 
