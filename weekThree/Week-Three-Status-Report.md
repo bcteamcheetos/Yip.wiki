@@ -1,0 +1,45 @@
+Week Three Team Project Status Report
+
+Yip Team Members:
+ * Alejandra Valencia
+ * Nicole Inman
+ * Kyu Kim
+ * James McElroy
+ * Neil McCracken
+
+11/9-11/15
+
+GitHub Repo/Wiki:
+
+## Staffing ##
+![Team Staffing Roles](../tableImages/StaffingRoles.png)
+
+ **Task List-Work Breakdown Structure (WBS)**
+
+ ## 1. Tasks Remaining to do-Major Checkpoints
+
+  ![Team Staffing Roles](../tableImages/TasksRemaining.png)
+
+ ## 2. Current/Completed Tasks
+
+   ![Team Staffing Roles](../tableImages/CurrentCompleted.png)
+
+ ## 3. Activity Summary
+
+   ![Team Staffing Roles](IndActivity/Kyu.jpg)
+
+   ![Team Staffing Roles](IndActivity/Alejandra.png)
+
+   ![Team Staffing Roles](IndActivity/Nicole.png)
+
+   ![Team Staffing Roles](IndActivity/Neil.png)
+
+   ![Team Staffing Roles](ActivitySummary/James.JPG)
+
+ ## 4. Problems Encountered or potential problems expected
+
+   ![Team Staffing Roles](../tableImages/ProblemsEncountered.png)
+
+ ## 5. Team Retrospective
+
+ In accordance with the number one overall priority for the week, the team’s focus was building a functioning prototype that would make API calls to a database. Our team had to decide what platform to use when building our project (ASP.NET CORE vs Node.JS), as well as what kind of database to use (SQL vs NOSQL). As a group we agreed the best way to start was by having each team members revisit past tutorials along with finding new material. Our efforts this week were more individual based compared to the previous two weeks. We weren’t sure which platform to use because the team members leading the API effort found that connecting an API to an MVC project on ASP.NET CORE was much more difficult than anticipated. We scheduled a meeting with Phil to get his professional opinion. Nicole also found a tutorial that met our project requirements which helped us get started.  We were able to modify this tutorial to fit the scope of our project. We also had a breakthrough in connecting the project to our cloud base MongoDB (Atlas). Currently we can create, delete, edit and update our application through API calls from multiple connections.  
