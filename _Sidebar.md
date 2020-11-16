@@ -6,7 +6,7 @@ Project Deliverables Week 2
 
 Project Deliverables Week 3 (11/9-11/15)
  * [Weekly Team Status Report](https://github.com/bcteamcheetos/Yip/wiki/Week-Three-Status-Report)
- * [MongoDB (API Implementation)]
+ * [MongoDB (API Implementation)](https://github.com/bcteamcheetos/Yip/wiki/MongoDB-API-Calls)
 
 GitHub Docs
 * [Branching](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-branches)
