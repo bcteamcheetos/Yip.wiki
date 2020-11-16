@@ -1,8 +1,11 @@
-Project Deliverables
+Project Deliverables Week 2
  * [SRS](https://github.com/bcteamcheetos/Yip/wiki/SRS)
  * [Team Charter](https://github.com/bcteamcheetos/Yip/wiki/Team-Charter)
  * [Weekly Team Status Report](https://github.com/bcteamcheetos/Yip/wiki/Weekly-Team-Status-Report)
  * [UI Prototype](https://github.com/bcteamcheetos/Yip/wiki/UI-Prototype)
+
+Project Deliverables Week 3 (11/9-11/14)
+ * [Weekly Team Status Report]
 
 
 GitHub Docs
