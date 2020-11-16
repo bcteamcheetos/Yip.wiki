@@ -5,7 +5,7 @@ Project Deliverables Week 2
  * [UI Prototype](https://github.com/bcteamcheetos/Yip/wiki/UI-Prototype)
 
 Project Deliverables Week 3 (11/9-11/14)
- * [Weekly Team Status Report]
+ * [Weekly Team Status Report](https://github.com/bcteamcheetos/Yip/wiki/Week-Three-Status-Report)
 
 
 GitHub Docs
