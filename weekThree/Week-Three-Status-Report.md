@@ -26,13 +26,13 @@ GitHub Repo/Wiki:
 
  ## 3. Activity Summary
 
-   ![Team Staffing Roles](../ActivitySummary/Kyu.jpg)
+   ![Team Staffing Roles](../ActivitySummary/KyuThree.jpg)
 
-   ![Team Staffing Roles](../ActivitySummary/Alejandra.png)
+   ![Team Staffing Roles](../ActivitySummary/AlejandraThree.png)
 
-   ![Team Staffing Roles](../ActivitySummary/Nicole.png)
+   ![Team Staffing Roles](../ActivitySummary/NicoleThree.png)
 
-   ![Team Staffing Roles](../ActivitySummary/Neil.png)
+   ![Team Staffing Roles](../ActivitySummary/NeilThree.png)
 
    ![Team Staffing Roles](ActivitySummary/James.JPG)
 
