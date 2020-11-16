@@ -26,3 +26,7 @@ A Google Cloud Compute VM will be storing data on our restaurants in an easily a
 While posting a new review, the API will need to be called in order to populate the restaurant list. After the query is successful, the drop-down box will be populated with the available restaurants in the system. 
 
 This API implementation is not flexible and is not intended for further use. 
+
+## __Models__
+
+  ![Team Staffing Roles](images/Models.png)
