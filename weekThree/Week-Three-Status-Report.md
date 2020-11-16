@@ -28,9 +28,9 @@ GitHub Repo/Wiki:
 
    ![Team Staffing Roles](../IndActivity/Kyu.jpg)
 
-   ![Team Staffing Roles](../IndActivity/Alejandra.png)
+   ![Team Staffing Roles](IndActivity/Alejandra.png)
 
-   ![Team Staffing Roles](../IndActivity/Nicole.png)
+   ![Team Staffing Roles](/../IndActivity/Nicole.png)
 
    ![Team Staffing Roles](../IndActivity/Neil.png)
 
