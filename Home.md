@@ -8,8 +8,9 @@
 |---|--------|-----------|
 | 2 | Nicole | Inman     |
 
-Project Name:	Test Case Yip Review	Author: Nicole Inman								
-Version:	1	Date: 10/19/2020								
+|Project Name:|	Test | Case Yip Review|	Author: Nicole Inman|
+|-------------|-----------------------|-----------------------|								
+|Version:     |	1     | Date: 10/19/2020								
 		Version:1.0								
 		Tester: Nicole								
 		"Date of Test: 10/18,
