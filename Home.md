@@ -3,3 +3,5 @@
 ## Navigation to the Project is in the sidebar.
 
 ![](https://github.com/bcteamcheetos/testRepo/blob/main/images/Chester_Cheetah.png)
+
+[Test Case]((/TestCase/gitwikiTeamTestCases.xslx))
