@@ -4,5 +4,6 @@
 
 ![](https://github.com/bcteamcheetos/testRepo/blob/main/images/Chester_Cheetah.png)
 
-![Test Case]((/gitwikiTeamTestCases.xslx))
-![Blah](https://github.com/bcteamcheetos/Yip/gitwikiTeamTestCases.xslx)
+| 1 | Neil   | McCracken |
+|---|--------|-----------|
+| 2 | Nicole | Inman     |
