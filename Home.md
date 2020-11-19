@@ -4,5 +4,5 @@
 
 ![](https://github.com/bcteamcheetos/testRepo/blob/main/images/Chester_Cheetah.png)
 
-[Test Case]((/TestCase/gitwikiTeamTestCases.xslx))
+![Test Case]((/gitwikiTeamTestCases.xslx))
 ![Blah](https://github.com/bcteamcheetos/Yip/gitwikiTeamTestCases.xslx)
