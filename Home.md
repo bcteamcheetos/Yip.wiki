@@ -8,8 +8,3 @@
 |---|--------|-----------|
 | 2 | Nicole | Inman     |
 
-![Test Case 1.0](https://github.com/bcteamcheetos/testRepo/blob/main/images/TeamCheetoTestCase1.0.png)
-
-![Test Case 1.1](images/TeamCheetoTestCase1.1.png)
-         
-![Test Case 1.2](images/TeamCheetoTestCase1.2.png)
