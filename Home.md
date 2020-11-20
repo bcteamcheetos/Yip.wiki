@@ -2,7 +2,7 @@
 
 ## Navigation to the Project is in the sidebar.
 
-![](![TestCase](https://github.com/bcteamcheetos/yip/yip.wiki/images/TeamCheetoTestCase1.0.png))
+![TestCase](https://github.com/bcteamcheetos/yip/yip.wiki/images/TeamCheetoTestCase1.0.png)
 
 | 1 | Neil   | McCracken |
 |---|--------|-----------|
