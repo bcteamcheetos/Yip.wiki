@@ -7,7 +7,7 @@ Yip Team Members:
  * James McElroy
  * Neil McCracken
 
-11/9-11/15
+11/16-11/22
 
 GitHub Repo/Wiki:
 
@@ -27,7 +27,7 @@ GitHub Repo/Wiki:
 
  ## 3. Current Tasks
 
-  ![Team Staffing Roles](tableImages/currentTaskWeekFour.png)
+  ![Team Staffing Roles](tableImages/CurrentTaskWeekFour.png)
 
  ## 4. Activity Summary
 
