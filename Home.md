@@ -4,7 +4,4 @@
 
 
 
-| 1 | Neil   | McCracken |
-|---|--------|-----------|
-| 2 | Nicole | Inman     |
 
