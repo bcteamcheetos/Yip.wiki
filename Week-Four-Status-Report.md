@@ -31,20 +31,20 @@ GitHub Repo/Wiki:
 
  ## 4. Activity Summary
 
-   ![Team Staffing Roles](ActivitySummary/KyuThree.jpg)
+   ![Team Staffing Roles](ActivitySummary/KyuFour.png)
 
-   ![Team Staffing Roles](ActivitySummary/AlejandraThree.png)
+   ![Team Staffing Roles](ActivitySummary/AlejandraFour.png)
 
    ![Team Staffing Roles](ActivitySummary/NicoleFour.png)
 
    ![Team Staffing Roles](ActivitySummary/NeilThree.png)
 
-   ![Team Staffing Roles](ActivitySummary/James.JPG)
+   ![Team Staffing Roles](ActivitySummary/JamesFour.JPG)
 
  ## 5. Problems Encountered or potential problems expected
 
-   ![Team Staffing Roles](tableImages/ProblemsEncounteredWeekThree.png)
+   ![Team Staffing Roles](tableImages/ProblemsEncounteredWeekFour.png)
 
  ## 6. Team Retrospective
 
- In accordance with the number one overall priority for the week, the team’s focus was building a functioning prototype that would make API calls to a database. Our team had to decide what platform to use when building our project (ASP.NET CORE vs Node.JS), as well as what kind of database to use (SQL vs NOSQL). As a group we agreed the best way to start was by having each team members revisit past tutorials along with finding new material. Our efforts this week were more individual based compared to the previous two weeks. We weren’t sure which platform to use because the team members leading the API effort found that connecting an API to an MVC project on ASP.NET CORE was much more difficult than anticipated. We scheduled a meeting with Phil to get his professional opinion. Nicole also found a tutorial that met our project requirements which helped us get started.  We were able to modify this tutorial to fit the scope of our project. We also had a breakthrough in connecting the project to our cloud base MongoDB (Atlas). Currently we can create, delete, edit and update our application through API calls from multiple connections.  
+ This week we made quite a bit of progress. We were able to connect our REST API to MongoDB. We also incorporated a bootstrap design, simplified the login functionality, and performed most of our unit testing. We ran into some merge conflicts on one of our GitHub branches that will be addressed before we approve the pull request first thing next week. Our test cases were completed this week. The test cases match the current progression of the application.  
