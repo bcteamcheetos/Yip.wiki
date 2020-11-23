@@ -27,7 +27,7 @@ GitHub Repo/Wiki:
 
  ## 3. Current Tasks
 
-  ![Team Staffing Roles](tableImages/currentTasksWeekFour.png)
+  ![Team Staffing Roles](tableImages/currentTaskWeekFour.png)
 
  ## 4. Activity Summary
 
