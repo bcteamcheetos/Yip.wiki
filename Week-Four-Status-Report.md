@@ -13,7 +13,7 @@ GitHub Repo/Wiki:
 
 ## Staffing ##
 
- ![Team Staffing Roles](/tableImages/StaffingRoles.png)
+ ![Team Staffing Roles](tableImages/StaffingRoles.png)
 
  **Task List-Work Breakdown Structure (WBS)**
 
