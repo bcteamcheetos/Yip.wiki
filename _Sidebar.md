@@ -10,6 +10,7 @@ Project Deliverables Week 3 (11/9-11/15)
 
 Project Deliverables Week 4 (11/16-11/22)
  * [Yip Test Cases](https://github.com/bcteamcheetos/Yip/wiki/Yip-Test-Cases)
+ * [Weekly Team Status Report](https://github.com/bcteamcheetos/Yip/wiki/Week-Four-Status-Report)
 
 GitHub Docs
 * [Branching](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-branches)
