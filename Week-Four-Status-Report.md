@@ -39,7 +39,7 @@ GitHub Repo/Wiki:
 
    ![Team Staffing Roles](ActivitySummary/NeilThree.png)
 
-   ![Team Staffing Roles](ActivitySummary/JamesFour.JPG)
+   ![Team Staffing Roles](ActivitySummary/JamesFour.jpg)
 
  ## 5. Problems Encountered or potential problems expected
 
