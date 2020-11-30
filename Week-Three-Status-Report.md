@@ -31,7 +31,7 @@ GitHub Repo/Wiki:
 
  ## 4. Activity Summary
 
-   ![Team Staffing Roles](ActivitySummary/KyuThree.jpg)
+   ![Team Staffing Roles](ActivitySummary/KyuThree.png)
 
    ![Team Staffing Roles](ActivitySummary/AlejandraThree.png)
 
@@ -39,7 +39,7 @@ GitHub Repo/Wiki:
 
    ![Team Staffing Roles](ActivitySummary/NeilThree.png)
 
-   ![Team Staffing Roles](ActivitySummary/James.JPG)
+   ![Team Staffing Roles](ActivitySummary/James.png)
 
  ## 5. Problems Encountered or potential problems expected
 
