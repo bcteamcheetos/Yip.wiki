@@ -23,27 +23,27 @@ GitHub Repo/Wiki:
 
  ## 2. Completed Tasks
 
-   ![Team Staffing Roles](tableImages/CompletedTasksWeekFour.png)
+   ![Team Staffing Roles](tableImages/CompletedTasksWeekFive.jpg)
 
  ## 3. Current Tasks
 
-  ![Team Staffing Roles](tableImages/CurrentTaskWeekFour.png)
+  ![Team Staffing Roles](tableImages/CurrentTaskWeekFive.jpg)
 
  ## 4. Activity Summary
 
    ![Team Staffing Roles](ActivitySummary/KyuFive.png)
 
-   ![Team Staffing Roles](ActivitySummary/AlejandraFive.jpg)
+   ![Team Staffing Roles](ActivitySummary/AlejandraFive.png)
 
-   ![Team Staffing Roles](ActivitySummary/NicoleFive.jpg)
+   ![Team Staffing Roles](ActivitySummary/NicoleFive.png)
 
-   ![Team Staffing Roles](ActivitySummary/NeilFive.jpg)
+   ![Team Staffing Roles](ActivitySummary/NeilFive.png)
 
-   ![Team Staffing Roles](ActivitySummary/JamesFive.jpg)
+   ![Team Staffing Roles](ActivitySummary/JamesFive.png)
 
  ## 5. Problems Encountered or potential problems expected
 
-   ![Team Staffing Roles](tableImagesProblemsEncounteredWeekFive.jpg)
+   ![Team Staffing Roles](tableImages/ProblemsEncounteredWeekFive.png)
 
 ## 6. Updated List of Steps
 
