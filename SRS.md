@@ -44,35 +44,10 @@ Important to note are features that were considered but are not being included. 
 ![alt text](images/UseCaseScenarios.png)
 
 ## __List of Steps__
-
- 1. Establish secure connection to Internet
- 2. Launch app
- 3. Login page
-    -   Enter Username
-    -   Enter Password
- 4. System will bring user to Home Page
- 5. Push two buttons in the navbar (New Review, View Saved Review)
- 6. Click New Review
-    -   System directs user to the new review page
-    -   Start a new review
-        -    User enters restaurant in text box
-        -    User enters date in text box
-        -    User chooses 1-5 in asterisks for rating a restaurant from a drop down menu
-        -    User writes a review in comment box
-             -     Systems connects with a local server and the review is saved on a local server
- 7. User clicks View Saved review
-    -   User view saved review
-        -    User can delete review from the local server
-        -    User can edit review from the local server
-    -   Click Edit Review
-        -  User connects to a local server and saves review to database 
-    -    Click Delete Review
-         -  Connects to a local server and delete review from database 
- 8. User Closes App
+![alt text](images/UpdatedListofSteps.png)
+ 
 
  ## __Test Plan__
-
- ## Sequence Diagram
 ![Test Plan Table](tableImages/testPlan.png)
 
 ## Activity Diagram
