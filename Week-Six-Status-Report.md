@@ -7,7 +7,7 @@ Yip Team Members:
  * James McElroy
  * Neil McCracken
 
-11/30-12/6
+11/30-12/06
 
 GitHub Repo/Wiki:
 
