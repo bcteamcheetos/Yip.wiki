@@ -17,7 +17,7 @@ Project Deliverables Week 5 (11/23-11/29)
 
 Project Deliverables Week 6 (11/30-12/06)
  * [Weekly Team Status Report](https://github.com/bcteamcheetos/Yip/wiki/Week-Six-Status-Report)
- * [Yip Test Cases](https://github.com/bcteamcheetos/Yip/wiki/Yip-Test-Cases1.1)
+ * [Yip Test Cases 1.1](https://github.com/bcteamcheetos/Yip/wiki/Yip-Test-Cases1.1)
 
 
 GitHub Docs
