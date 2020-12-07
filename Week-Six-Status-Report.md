@@ -47,6 +47,6 @@ GitHub Repo/Wiki:
 
 
 
-## 7. Team Retrospective
+## 6. Team Retrospective
 This week we finished the login module and made is so that users can log into the application with a predefined username and password stored in MongoDB. We ensured that the app is fully functioning and talked about the final touches (like images and alignment). We also started working on our PowerPoint presentation. Next week we will begin practicing our delivery. 
 
